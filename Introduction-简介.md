@@ -1,10 +1,10 @@
-## Background_背景
+## Background 背景
 
 Sleep is crucial for brain homeostasis, emotion regulation, memory consolidation, and spatial orientation. Inadequate sleep can lead to severe physiological disorders, potentially indicating the onset of neurodegenerative diseases. Previous studies have demonstrated that sleep deprivation (SD) results in memory deficits and increased foraging behavior in mice. However, the molecular changes across different brain regions remain to be elucidated due to technical limitations.Toinvestigate the region-specific gene expression and cellular interactions following acute SD, this study utilized six 9-week-old male C57BL/6J mice, with three undergoing 5 hours of SD and three serving as controls. The brains were cryo-embedded and analyzed using the updated Spatially enhanced-resolution omics-sequencing V1.3 (Stereo-seq V1.3) technology.
 
 睡眠对于大脑稳态、情绪调节、记忆巩固和空间定向至关重要。睡眠不足可能导致严重的生理紊乱，甚至导致神经退行性疾病的发作。研究表明，睡眠剥夺（SD）会导致小鼠记忆缺陷和觅食行为增加。然而由于技术限制，睡眠剥夺后不同脑区的分子变化仍有待阐明。为了研究急性SD后特定脑区的基因表达和细胞相互作用，本研究使用了六只9周龄的雄性C57BL/6J小鼠，其中三只经历了5小时的SD，三只作为对照组。使用更新的空间增强分辨率组学测序V1.3（Stereo-seq V1.3）技术对冷冻包埋后的小鼠进行分析。
 
-## Methods_方法
+## Methods 方法
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig1.png" alt="描述" width="500"/>
 </div>
@@ -24,7 +24,7 @@ Figure 2. Workflow of Stereo-seq V1.3.The whole workflow includes sample
 图2. Stereo-seq V1.3的工作流程。
 整个工作流程包括样本准备、染色和成像、mRNA捕获和cDNA合成、文库构建、测序以及数据分析和可视化。
 
-## Results_结果
+## Results 结果
 
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig3.png" alt="描述" width="500"/>
@@ -50,6 +50,6 @@ Figure 4. Differential gene expression after sleep deprivation. a. Main brain 
 </div>
 Figure 5. Changes in cell-to-cell interactions after sleep deprivation. a. Cell types in the isocortex. b. Distribution of the subcluster “334 Microglia NN” in the isocortex. c. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in CT1. d. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in EP1. e. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoE pathway in CT1. f. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoEpathway in EP1.
 
-## Conclusion_结论
+## Conclusion 结论
 These findings indicate that sleep deprivation affects brain functions, providing insights into the molecular mechanisms underlying the effects of sleep deprivation and offering a high-resolution transcriptomics profiling database and potential directions for future research on related diseases.
 
