@@ -2,12 +2,17 @@
 
 Sleep is crucial for brain homeostasis, emotion regulation, memory consolidation, and spatial orientation. Inadequate sleep can lead to severe physiological disorders, potentially indicating the onset of neurodegenerative diseases. Previous studies have demonstrated that sleep deprivation (SD) results in memory deficits and increased foraging behavior in mice. However, the molecular changes across different brain regions remain to be elucidated due to technical limitations.Toinvestigate the region-specific gene expression and cellular interactions following acute SD, this study utilized six 9-week-old male C57BL/6J mice, with three undergoing 5 hours of SD and three serving as controls. The brains were cryo-embedded and analyzed using the updated Spatially enhanced-resolution omics-sequencing V1.3 (Stereo-seq V1.3) technology.
 
+睡眠对于大脑稳态、情绪调节、记忆巩固和空间定向至关重要。睡眠不足可能导致严重的生理紊乱，甚至导致神经退行性疾病的发作。研究表明，睡眠剥夺（SD）会导致小鼠记忆缺陷和觅食行为增加。然而由于技术限制，睡眠剥夺后不同脑区的分子变化仍有待阐明。为了研究急性SD后特定脑区的基因表达和细胞相互作用，本研究使用了六只9周龄的雄性C57BL/6J小鼠，其中三只经历了5小时的SD，三只作为对照组。使用更新的空间增强分辨率组学测序V1.3（Stereo-seq V1.3）技术对冷冻包埋后的小鼠进行分析。
+
 ## Methods_方法
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig1.png" alt="描述" width="500"/>
 </div>
 
 Figure 1. Sleep Deprivation. Six 9-week-old male C57BL/6J mice were maintained on a stable 12-hour light/dark cycle. The experimental group (EP) of three mice underwent 5 hours of sleep deprivation through gentle cage tapping, while the control group (CT) had 5 hours of normal sleep. All mice were subsequently euthanized and dissected. The brains were cryo-embedded using OCT.
+
+图1. 睡眠剥夺
+六只9周龄的雄性C57BL/6J小鼠被维持在稳定的12小时光/暗循环中。实验组（EP）的三只小鼠通过轻敲笼子经历了5小时的睡眠剥夺，而对照组（CT）的三只小鼠则有5小时的正常睡眠。所有的小鼠随后通过脱颈处理后，进行解剖，大脑进行OCT包埋。
 
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig2.png" alt="描述" width="600"/>
@@ -16,14 +21,18 @@ Figure 1. Sleep Deprivation. Six 9-week-old male C57BL/6J mice were maintained 
 
 Figure 2. Workflow of Stereo-seq V1.3.The whole workflow includes samplepreparation, stain and image, mRNA captureand cDNA synthesis, library construction,Sequencing, and Data analysis andvisualization.
 
+图2. Stereo-seq V1.3的工作流程。
+整个工作流程包括样本准备、染色和成像、mRNA捕获和cDNA合成、文库构建、测序以及数据分析和可视化。
 
 ## Results_结果
 
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig3.png" alt="描述" width="500"/>
 </div>
-Figure 3. Brain cell clustering and annotation. a. Over 100 million cells persample were segmented, and 87 subclasses were annotated using the Allen Brain Atlas single-cell dataset. b. Dot plot of marker genes for DG, CA1, CA2, and CA3 in the Allen Brain dataset. c. Dot plot of marker genes for DG, CA1, CA2, and CA3 in CT2. d. Clustering plot of the hippocampus. e. UMAP projection of the hippocampus by clustering. f. Detail of the CA2 subclusters.
+Figure 3. Brain cell clustering and annotation. a. Over 100 thousand cells persample were segmented, and 87 subclasses were annotated using the Allen Brain Atlas single-cell dataset. b. Dot plot of marker genes for DG, CA1, CA2, and CA3 in the Allen Brain dataset. c. Dot plot of marker genes for DG, CA1, CA2, and CA3 in CT2. d. Clustering plot of the hippocampus. e. UMAP projection of the hippocampus by clustering. f. Detail of the CA2 subclusters.
 
+图3. 脑细胞聚类和注释
+a. 每个样本中超过10万个细胞被分割，并使用Allen Brain Atlas单细胞数据集对87个亚类进行了注释。b. Allen Brain数据集中DG、CA1、CA2和CA3的标记基因的点图。c. CT2中DG、CA1、CA2和CA3的标记基因的点图。d. 海马体的聚类图。e. 海马体的UMAP投影聚类图。f. CA2亚群的详细信息。
 
 Table 1. Cell numbers and gene numbers after segmentation with an image-facilitated pipeline.
 <div align="center">
