@@ -4,13 +4,13 @@ Sleep is crucial for brain homeostasis, emotion regulation, memory consolidation
 
 ## Methods_方法
 <div style="text-align: center;">
-<img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig1.png" alt="描述" width="600"/>
+<img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig1.png" alt="描述" width="500"/>
 </div>
 
 Figure 1. Sleep Deprivation. Six 9-week-old male C57BL/6J mice were maintained on a stable 12-hour light/dark cycle. The experimental group (EP) of three mice underwent 5 hours of sleep deprivation through gentle cage tapping, while the control group (CT) had 5 hours of normal sleep. All mice were subsequently euthanized and dissected. The brains were cryo-embedded using OCT.
 
 <div style="text-align: center;">
-<img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig2.png" alt="描述" width="600"/>
+<img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig2.png" alt="描述" width="500"/>
 </div>
 
 
