@@ -33,6 +33,7 @@ Figure 2. Workflow of Stereo-seq V1.3.The whole workflow includes sample
 </div>
 Figure 3. Brain cell clustering and annotation. a. Over 100 thousand cells persample were segmented, and 87 subclasses were annotated using the Allen Brain Atlas single-cell dataset. b. Dot plot of marker genes for DG, CA1, CA2, and CA3 in the Allen Brain dataset. c. Dot plot of marker genes for DG, CA1, CA2, and CA3 in CT2. d. Clustering plot of the hippocampus. e. UMAP projection of the hippocampus by clustering. f. Detail of the CA2 subclusters.
 
+
 图3. 脑细胞聚类和注释
 a. 每个样本中超过10万个细胞被分割，并使用Allen Brain Atlas单细胞数据集对87个亚类进行了注释。b. Allen Brain数据集中DG、CA1、CA2和CA3的标记基因的点图。c. CT2中DG、CA1、CA2和CA3的标记基因的点图。d. 海马体的聚类图。e. 海马体的UMAP投影聚类图。f. CA2亚群的详细信息。
 
