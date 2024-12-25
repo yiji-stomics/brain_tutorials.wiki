@@ -50,7 +50,8 @@ Figure 4. Differential gene expression after sleep deprivation. a. Main brain 
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig5.png" alt="描述" width="500"/>
 </div>
-Figure 5. Changes in cell-to-cell interactions after sleep deprivation. a. Cell types in the isocortex. b. Distribution of the subcluster “334 Microglia NN” in the isocortex. c. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in CT1. d. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in EP1. e. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoE pathway in CT1. f. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoEpathway in EP1.
+Figure 5. Changes in cell-to-cell interactions after sleep deprivation. a. Cell types in the isocortex. b. Distribution of the subcluster “334 Microglia NN” in the isocortex. c. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in CT1. d. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in EP1. e. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoE pathway in CT1. f. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoEpathway in EP1.  
+
 
 图5. 睡眠剥夺后细胞间相互作用的变化。a.等皮层中的细胞类型。b.等皮层中亚群“334 微胶质细胞 NN”的分布。c. CT1中“021 L4 RSP-ACA Glut”与SLIT通路上其他细胞类型之间的自分泌和旁分泌细胞相互作用。d. EP1中“021 L4 RSP-ACA Glut”与SLIT通路上其他细胞类型之间的自分泌和旁分泌细胞相互作用。e. CT1中“334 微胶质细胞 NN”与APOE通路上其他细胞类型的细胞接触相互作用。f. EP1中“334 微胶质细胞 NN”与APOE通路上其他细胞类型的细胞接触相互作用。
 
