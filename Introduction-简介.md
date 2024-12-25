@@ -11,6 +11,7 @@ Sleep is crucial for brain homeostasis, emotion regulation, memory consolidation
 
 Figure 1. Sleep Deprivation. Six 9-week-old male C57BL/6J mice were maintained on a stable 12-hour light/dark cycle. The experimental group (EP) of three mice underwent 5 hours of sleep deprivation through gentle cage tapping, while the control group (CT) had 5 hours of normal sleep. All mice were subsequently euthanized and dissected. The brains were cryo-embedded using OCT.
 
+
 图1. 睡眠剥夺
 六只9周龄的雄性C57BL/6J小鼠被维持在稳定的12小时光/暗循环中。实验组（EP）的三只小鼠通过轻敲笼子经历了5小时的睡眠剥夺，而对照组（CT）的三只小鼠则有5小时的正常睡眠。所有的小鼠随后通过脱颈处理后，进行解剖，大脑进行OCT包埋。
 
@@ -20,6 +21,7 @@ Figure 1. Sleep Deprivation. Six 9-week-old male C57BL/6J mice were maintained 
 
 
 Figure 2. Workflow of Stereo-seq V1.3.The whole workflow includes samplepreparation, stain and image, mRNA captureand cDNA synthesis, library construction,Sequencing, and Data analysis andvisualization.
+
 
 图2. Stereo-seq V1.3的工作流程。
 整个工作流程包括样本准备、染色和成像、mRNA捕获和cDNA合成、文库构建、测序以及数据分析和可视化。
@@ -34,7 +36,10 @@ Figure 3. Brain cell clustering and annotation. a. Over 100 thousand cells pe
 图3. 脑细胞聚类和注释
 a. 每个样本中超过10万个细胞被分割，并使用Allen Brain Atlas单细胞数据集对87个亚类进行了注释。b. Allen Brain数据集中DG、CA1、CA2和CA3的标记基因的点图。c. CT2中DG、CA1、CA2和CA3的标记基因的点图。d. 海马体的聚类图。e. 海马体的UMAP投影聚类图。f. CA2亚群的详细信息。
 
+
 表格1.图像辅助流程分割后的细胞数量和基因数量。
+
+
 Table 1. Cell numbers and gene numbers after segmentation with an image-facilitated pipeline.
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_tab1.png" alt="描述" width="500"/>
@@ -44,6 +49,7 @@ Table 1. Cell numbers and gene numbers after segmentation with an image-facilita
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig4.png" alt="描述" width="500"/>
 </div>
 Figure 4. Differential gene expression after sleep deprivation. a. Main brain areas. The brain was divided into isocortex, hippocampus, thalamus, hypothalamus, and OLF_CTXs_CUN (olfactory areas, cortical subplate, and cerebral nuclei). b. Bar graph of enriched GO terms across differentially expressed genes (DEGs) in the hippocampus. c. Bar graph of enriched GO terms across DEGs in the thalamus. d. Bar graph of enriched GO terms across DEGs in the isocortex. e. Enrichment network for hippocampus with DEGs after sleep deprivation.
+
 
 图4. 睡眠剥夺后的差异基因表达。a.主要脑区。脑被分为等皮层、海马体、丘脑、下丘脑和OLF_CTXs_CUN（嗅觉区、皮层下板和脑核）。b.在海马体中富集的差异表达基因（DEGs）的GO术语条形图。c.在丘脑中富集的DEGs的GO术语条形图。d.在等皮层中富集的DEGs的GO术语条形图。e.睡眠剥夺后海马体中DEGs的富集网络。
 
