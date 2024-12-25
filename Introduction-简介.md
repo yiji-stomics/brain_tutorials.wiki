@@ -50,6 +50,8 @@ Table 1. Cell numbers and gene numbers after segmentation with an image-facilita
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_tab1.png" alt="描述" width="500"/>
 </div>
 
+### 差异基因分析及通路富集
+
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig4.png" alt="描述" width="500"/>
 </div>
@@ -58,9 +60,12 @@ Figure 4. Differential gene expression after sleep deprivation. a. Main brain 
 
 图4. 睡眠剥夺后的差异基因表达。a.主要脑区。脑被分为等皮层、海马体、丘脑、下丘脑和OLF_CTXs_CUN（嗅觉区、皮层下板和脑核）。b.在海马体中富集的差异表达基因（DEGs）的GO术语条形图。c.在丘脑中富集的DEGs的GO术语条形图。d.在等皮层中富集的DEGs的GO术语条形图。e.睡眠剥夺后海马体中DEGs的富集网络。
 
+### 细胞通讯
+
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig5.png" alt="描述" width="500"/>
 </div>
+
 Figure 5. Changes in cell-to-cell interactions after sleep deprivation. a. Cell types in the isocortex. b. Distribution of the subcluster “334 Microglia NN” in the isocortex. c. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in CT1. d. Autocrine and paracrine cell interactions between “021 L4 RSP-ACA Glut” and other cell types on the SLIT pathway in EP1. e. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoE pathway in CT1. f. Cell contact interactions between “334 Microglia NN” and other cell types on the ApoEpathway in EP1.  
 
 
