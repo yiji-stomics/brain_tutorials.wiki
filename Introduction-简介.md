@@ -55,6 +55,7 @@ Table 1. Cell numbers and gene numbers after segmentation with an image-facilita
 <div align="center">
 <img src="https://github.com/yiji-stomics/brain_tutorials/blob/main/tutorials_figs/introduction/introduction_fig4.png" alt="描述" width="500"/>
 </div>
+
 Figure 4. Differential gene expression after sleep deprivation. a. Main brain areas. The brain was divided into isocortex, hippocampus, thalamus, hypothalamus, and OLF_CTXs_CUN (olfactory areas, cortical subplate, and cerebral nuclei). b. Bar graph of enriched GO terms across differentially expressed genes (DEGs) in the hippocampus. c. Bar graph of enriched GO terms across DEGs in the thalamus. d. Bar graph of enriched GO terms across DEGs in the isocortex. e. Enrichment network for hippocampus with DEGs after sleep deprivation.
 
 
