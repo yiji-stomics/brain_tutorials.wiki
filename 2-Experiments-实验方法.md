@@ -14,6 +14,7 @@ The permeabilization optimization experiment was conducted according to [Stereo-
 时空透化实验参考[Stereo-seq透化试剂套装V1.1（载体版）使用说明书](https://cdn-newfile.stomics.tech/Stereo-seq%E9%80%8F%E5%8C%96%E8%AF%95%E5%89%82%E5%A5%97%E8%A3%85V1.1%EF%BC%88%E8%BD%BD%E4%BD%93%E7%89%88%EF%BC%89%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf)进行操作。最终根据结果，可以决定每个样本的时空实验的透化时间为：
 
 
+<div align="center">
 
 | Groups<br>分组   | Sample Name<br>样本名 | Permeabilization Time<br>透化时间 |
 | ------ | ------ | -------- |
@@ -24,6 +25,7 @@ The permeabilization optimization experiment was conducted according to [Stereo-
 | Control Group<br>对照组 | CT2    | 6min     |
 | Control Group<br>对照组 | CT4    | 6min     |
 
+</div>
 
 ## 2.3时空转录组实验
 实验参考Stereo-seq转录组试剂套装（载体版兼容H&E）使用说明书（版本号A）
