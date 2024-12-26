@@ -1,3 +1,9 @@
+This tutorial aims to provide a complete guide to the spatiotemporal workflow, covering everything from sample preparation to data analysis. By using a case study on sleep deprivation in mice, we hope to give you a thorough understanding of the application of spatiotemporal techniques, enabling you to more effectively design your research, prepare your experiments, and conduct your analyses.
+
+
+本教程旨在提供一套完整的时空流程指导，包括从样本准备到数据分析的全过程。我们借用以下这个小鼠睡眠剥夺的案例，希望能够帮助大家系统地了解时空技术的应用全貌，从而更好地完成研究设计、实验准备以及分析过程。
+
+
 ## Background 背景
 
 Sleep is crucial for brain homeostasis, emotion regulation, memory consolidation, and spatial orientation. Inadequate sleep can lead to severe physiological disorders, potentially indicating the onset of neuro degenerative diseases. Previous studies have demonstrated that sleep deprivation (SD) results in memory deficits and increased foraging behavior in mice. However, the molecular changes across different brain regions remain to be elucidated due to technical limitations.To investigate the region-specific gene expression and cellular interactions following acute SD, this study utilized six 9-week-old male C57BL/6J mice, with three undergoing 5 hours of SD and three serving as controls. The brains were cryo-embedded and analyzed using the updated Spatially enhanced-resolution omics-sequencing V1.3 (Stereo-seq V1.3) technology.
