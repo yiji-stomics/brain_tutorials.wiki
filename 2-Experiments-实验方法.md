@@ -18,12 +18,12 @@ The permeabilization optimization experiment was conducted according to [Stereo-
 
 | Groups<br>分组   | Sample Name<br>样本名 | Permeabilization Time<br>透化时间 |
 | ------ | ------ | -------- |
-| <p align="center">Experiment Group<br>实验组</p> | EP1    | 6min     |
-| Experiment Group<br>实验组 | EP2    | 6min     |
-| Experiment Group<br>实验组 | EP4    | 6min     |
-| Control Group<br>对照组 | CT1    | 6min     |
-| Control Group<br>对照组 | CT2    | 6min     |
-| Control Group<br>对照组 | CT4    | 6min     |
+| <p align="center">Experiment Group<br>实验组</p> | <p align="center">EP1</p>    | <p align="center">6 min</p>     |
+| <p align="center">Experiment Group<br>实验组</p> | <p align="center">EP2</p>    | <p align="center">6 min</p>     |
+| <p align="center">Experiment Group<br>实验组</p> | <p align="center">EP4</p>    | <p align="center">6 min</p>     |
+| <p align="center">Control Group<br>对照组</p> | <p align="center">CT1</p>    | <p align="center">6 min</p>     |
+| <p align="center">Control Group<br>对照组</p> | <p align="center">CT2</p>    | <p align="center">6 min</p>     |
+| <p align="center">Control Group<br>对照组</p> | <p align="center">CT4</p>    | <p align="center">6 min</p>     |
 
 </div>
 
