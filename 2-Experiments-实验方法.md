@@ -18,16 +18,10 @@ The permeabilization optimization experiment was conducted according to [Stereo-
 | ------ | ------ | -------- |
 | Experiment Group<br>实验组 | EP1    | 6min     |
 | Experiment Group<br>实验组 | EP2    | 6min     |
-| Experiment Group<br>实验组 | EP3    | 6min     |
 | Experiment Group<br>实验组 | EP4    | 6min     |
-| Experiment Group<br>实验组 | EP5    | 6min     |
-| Experiment Group<br>实验组 | EP6    | 6min     |
 | Control Group<br>对照组 | CT1    | 6min     |
 | Control Group<br>对照组 | CT2    | 6min     |
-| Control Group<br>对照组 | CT3    | 6min     |
 | Control Group<br>对照组 | CT4    | 6min     |
-| Control Group<br>对照组 | CT5    | 6min     |
-| Control Group<br>对照组 | CT6    | 6min     |
 
 
 ## 2.3时空转录组实验
