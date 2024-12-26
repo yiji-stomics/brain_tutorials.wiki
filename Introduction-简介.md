@@ -1,7 +1,7 @@
-This tutorial aims to provide a complete guide to the spatiotemporal workflow, covering everything from sample preparation to data analysis. By using a case study on sleep deprivation in mice, we hope to give you a thorough understanding of the application of spatiotemporal techniques, enabling you to more effectively design your research, prepare your experiments, and conduct your analyses.
+This tutorial aims to provide a complete guide to the spatiotemporal workflow, covering everything from sample preparation to data analysis. By using a case study on sleep deprivation in mice, we hope to give you a thorough understanding of the application of Stereoseq V1.3 techniques, enabling you to more effectively design your research, prepare your experiments, and conduct your analyses.
 
 
-本教程旨在提供一套完整的时空流程指导，包括从样本准备到数据分析的全过程。我们借用以下这个小鼠睡眠剥夺的案例，希望能够帮助大家系统地了解时空技术的应用全貌，从而更好地完成研究设计、实验准备以及分析过程。
+本教程旨在提供一套完整的时空流程指导，包括从样本准备到数据分析的全过程。我们借用以下这个小鼠睡眠剥夺的案例，希望能够帮助大家系统地了解新鲜样本时空技术V1.3的应用全貌，从而更好地完成研究设计、实验准备以及分析过程。
 
 
 ## Background 背景
